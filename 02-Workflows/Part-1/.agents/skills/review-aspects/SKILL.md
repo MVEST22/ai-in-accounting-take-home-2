@@ -1,0 +1,5 @@
+---
+name: review-aspects
+description: Discover and classify review aspects with traceable evidence and human theme approval.
+---
+Read titles and bodies in their original language. Propose an initial theme list with boundaries and examples, then pause for approval. For later months, compare candidate themes with the approved definitions and request approval for genuinely new themes. Classify each distinct review using an LLM, independently of its star rating. For each supported aspect record the month, original one-based CSV record number, approved theme, positive/negative/neutral/mixed label, and exact evidence passage. A review may address multiple themes. Use mixed for conflicting evaluations of the same aspect. Record generic reviews as reviewed with no specific aspect. Check each quote against its source, enforce one label per review-theme pair, and calculate counts and percentages with code, using all retained reviews as the denominator. Cross-check coverage against the quantitative population.
