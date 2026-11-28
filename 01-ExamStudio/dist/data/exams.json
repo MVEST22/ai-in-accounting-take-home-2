@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Hotel journal entries",
+    "topic": "Excel \u00b7 ETL",
+    "file": "journal.xlsx",
+    "desc": "Reconcile the hotel ledger and identify who prepared each entry.",
+    "questions": [
+      [
+        "How many journal lines are in JELineItems?",
+        789,
+        "Count populated rows below the header. Each line represents one posting."
+      ],
+      [
+        "How many distinct journal entry numbers are there?",
+        394,
+        "Use UNIQUE on JENumber and count its rows. An entry can have multiple lines."
+      ],
+      [
+        "What is the total debit amount, to two decimals?",
+        1130428.13,
+        "Sum the Debit column without offsetting the credits."
+      ],
+      [
+        "How many lines have no matching preparer when both PreparerID and BusinessUnitID are required?",
+        148,
+        "Match on both fields. Count missing lookup pairs before assigning any name."
+      ]
+    ]
+  },
+  {
+    "name": "Chinook invoices",
+    "topic": "SQL \u00b7 Aggregation",
+    "file": "chinook.sqlite",
+    "desc": "Query invoice thresholds and trace customer geography through a join.",
+    "questions": [
+      [
+        "How many invoices are in the database?",
+        412,
+        "SELECT COUNT(*) FROM Invoice"
+      ],
+      [
+        "How many invoices have a total strictly above $20?",
+        4,
+        "SELECT COUNT(*) FROM Invoice WHERE Total > 20"
+      ],
+      [
+        "How many invoices belong to customers based in Brazil, Argentina or Chile?",
+        49,
+        "SELECT COUNT(*) FROM Invoice i JOIN Customer c ON c.CustomerId=i.CustomerId WHERE c.Country IN ('Brazil','Argentina','Chile')"
+      ],
+      [
+        "How many customers list a company?",
+        10,
+        "SELECT COUNT(Company) FROM Customer WHERE TRIM(Company) <> ''"
+      ]
+    ]
+  },
+  {
+    "name": "Restaurant sales",
+    "topic": "Excel \u00b7 Regression",
+    "file": "restaurant.xlsm",
+    "desc": "Build a daily sales series and estimate its relationship with temperature.",
+    "questions": [
+      [
+        "Sum netTotal by date in salesData. How many distinct sales dates are there?",
+        312,
+        "Group salesData by date, summing netTotal across all menu items."
+      ],
+      [
+        "Join daily sales to weatherData by date. How many sales dates have a numeric tmax?",
+        312,
+        "Keep each sales date once and exclude dates without a numeric maximum temperature."
+      ],
+      [
+        "Regress daily net sales on same-day tmax with an intercept. What is the slope, rounded to two decimals?",
+        7.58,
+        "Use SLOPE(daily sales, tmax) on matched dates. It measures the change in fitted daily sales per degree."
+      ],
+      [
+        "Using the full-precision coefficients, what daily net sales does this model predict at tmax = 60? Round to two decimals.",
+        3180.07,
+        "Use INTERCEPT(daily sales, tmax) + 60 \u00d7 SLOPE(daily sales, tmax). This is a fitted association."
+      ]
+    ]
+  }
+]
