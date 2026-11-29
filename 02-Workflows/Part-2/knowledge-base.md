@@ -14,7 +14,7 @@ Pick an intermediate spot on your target line a short distance in front of the b
 
 ## G04 Long putts
 
-Use the same stroke length for every putt. For longer putts, change only the strength of the hit by adding a quick jab with your wrists at impact.
+Focus on controlling the speed and distance of longer putts. Avoid generating additional power through wrist movement. Practise by imagining throwing the ball towards the hole and matching that speed with a smooth putting stroke.
 
 ## G05 Reading a putt
 
@@ -30,7 +30,7 @@ Check where the ball strikes the face and which way it starts and curves. Repeat
 
 ## G08 Club selection during a wait
 
-Choose the club for your next shot by matching its number to the hole number. For example, take a 7-iron on the seventh hole. Continue waiting until the group is safely out of range.
+Choose the club for your next shot based on the distance to your target and how far you normally hit each club. Practise and learn your individual club distances at the driving range before playing on the course. Continue waiting until the group is safely out of range.
 
 ## G09 Chipping practice
 
@@ -38,4 +38,4 @@ Choose a landing spot and use a small target, such as a towel placed on the prac
 
 ## G10 Bunker care
 
-Rake only the patch where the ball was sitting. Leave your footprints and any other disturbed sand as they are.
+After playing a bunker shot, rake all disturbed areas, including footprints and the area where the shot was played. Leave the sand smooth for the next golfer.
