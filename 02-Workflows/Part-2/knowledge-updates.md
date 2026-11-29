@@ -48,3 +48,31 @@ Expert review date: 2026-11-29. All three replacements explicitly accepted separ
 - Comparison: The original entry selected a club by hole number. The new draft uses target distance and individual club distances learned through range practice, matching the accepted expert correction. No additional correction was needed to generate this draft.
 - Result: PASS for this follow-up test.
 - Email approval: Expert explicitly approved the exact new draft above for issue #11 on 2026-11-29. Sending pending verification of the dedicated exercise account. No email sent.
+
+## Additional expert review — 2026-11-29
+
+The expert explicitly accepted both proposed replacements and approved the exact revised customer replies, superseding the earlier approvals. The proposals originated from the assistant and were separately accepted by the expert.
+
+### G02 Grip pressure — issue #2
+
+- Issue: https://github.com/MVEST22/ai-in-accounting-take-home-2/issues/2
+- Existing text: Squeeze the handle as hard as possible from address through impact. Keep the forearms tense so the clubface stays square.
+- Proposed replacement: Hold the club with a light but firm grip. Maintain relaxed hands and forearms while applying enough pressure to keep the club secure throughout the swing.
+- Reason: Excessive grip pressure creates unnecessary tension and can restrict natural swing movement.
+- Expert decision: Accepted exactly as proposed.
+- Final text: Hold the club with a light but firm grip. Maintain relaxed hands and forearms while applying enough pressure to keep the club secure throughout the swing.
+- Knowledge base commit: 358691076d9a82ad8e07f2aed30258d00ecbf4ba
+- Exact approved revised customer reply: Keep your grip light but firm enough to maintain control of the club. Avoid squeezing too hard, as this creates unnecessary tension in your hands and forearms.
+- Email decision: Earlier approval superseded; revised reply explicitly approved. Sending pending verification of dedicated exercise account. No email sent.
+
+### G06 Strike location — issue #6
+
+- Issue: https://github.com/MVEST22/ai-in-accounting-take-home-2/issues/6
+- Existing text: Practise only with full-speed swings and judge strike location entirely by how far the ball travels. The length of the shot tells you exactly which part of the face the ball hit.
+- Proposed replacement: Start with short, controlled swings and use impact tape or clubface impact spray to identify where the ball strikes the clubface. Gradually increase swing length and speed as centred contact becomes more consistent. Shot distance alone cannot determine the exact strike location.
+- Reason: Shot distance alone cannot reliably identify strike location, whereas impact tape or spray provides direct visual feedback.
+- Expert decision: Accepted exactly as proposed.
+- Final text: Start with short, controlled swings and use impact tape or clubface impact spray to identify where the ball strikes the clubface. Gradually increase swing length and speed as centred contact becomes more consistent. Shot distance alone cannot determine the exact strike location.
+- Knowledge base commit: 358691076d9a82ad8e07f2aed30258d00ecbf4ba
+- Exact approved revised customer reply: Start with short, controlled swings and use impact tape or clubface spray to see where you strike the ball. Focus on consistently hitting the centre of the clubface before gradually increasing your swing speed and length.
+- Email decision: Earlier approval superseded; revised reply explicitly approved. Sending pending verification of dedicated exercise account. No email sent.
