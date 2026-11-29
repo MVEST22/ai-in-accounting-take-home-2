@@ -47,4 +47,4 @@ Expert review date: 2026-11-29. All three replacements explicitly accepted separ
 - New draft: Choose the iron that you normally hit approximately 150 metres. Practise with your different irons at the driving range to learn your individual club distances, so you can make informed club selections when playing on the course.
 - Comparison: The original entry selected a club by hole number. The new draft uses target distance and individual club distances learned through range practice, matching the accepted expert correction. No additional correction was needed to generate this draft.
 - Result: PASS for this follow-up test.
-- Email approval: Pending separate expert approval for issue #11. No email sent.
+- Email approval: Expert explicitly approved the exact new draft above for issue #11 on 2026-11-29. Sending pending verification of the dedicated exercise account. No email sent.
