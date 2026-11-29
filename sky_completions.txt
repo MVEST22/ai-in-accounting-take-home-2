@@ -1,0 +1,1 @@
+Cannot generate: prompt contains tokens missing from the trained vocabulary. Run corpus mode instead.
