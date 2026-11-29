@@ -76,3 +76,23 @@ The expert explicitly accepted both proposed replacements and approved the exact
 - Knowledge base commit: 358691076d9a82ad8e07f2aed30258d00ecbf4ba
 - Exact approved revised customer reply: Start with short, controlled swings and use impact tape or clubface spray to see where you strike the ball. Focus on consistently hitting the centre of the clubface before gradually increasing your swing speed and length.
 - Email decision: Earlier approval superseded; revised reply explicitly approved. Sending pending verification of dedicated exercise account. No email sent.
+
+## Email delivery — 2026-11-29
+
+Dedicated account verified: mvest22sdu@gmail.com. Recipient: razvanghita599@gmail.com. All eleven exact approved final replies sent separately with original questions. Revised G02 and G06 supersede prior approvals. Initial sending attempt for issue #1 returned an invalid arguments error; sent folder checked before successful retry. No duplicate retry after success.
+
+All eleven message IDs verified in the dedicated account's Sent folder. The Sent search did not expose individual From headers; sender account was verified by profile before sending.
+
+| GitHub issue | Case | Gmail message ID | Status |
+|---|---|---|---|
+| [#1](https://github.com/MVEST22/ai-in-accounting-take-home-2/issues/1) | G01 | 1a228200953273d0 | Sent |
+| [#2](https://github.com/MVEST22/ai-in-accounting-take-home-2/issues/2) | G02 | 1a228203e3008473 | Sent |
+| [#3](https://github.com/MVEST22/ai-in-accounting-take-home-2/issues/3) | G03 | 1a22820457054c20 | Sent |
+| [#4](https://github.com/MVEST22/ai-in-accounting-take-home-2/issues/4) | G04 | 1a228204993bdc2a | Sent |
+| [#5](https://github.com/MVEST22/ai-in-accounting-take-home-2/issues/5) | G05 | 1a228204fc0943e6 | Sent |
+| [#6](https://github.com/MVEST22/ai-in-accounting-take-home-2/issues/6) | G06 | 1a22820533a73cb1 | Sent |
+| [#7](https://github.com/MVEST22/ai-in-accounting-take-home-2/issues/7) | G07 | 1a2282056b157a36 | Sent |
+| [#8](https://github.com/MVEST22/ai-in-accounting-take-home-2/issues/8) | G08 | 1a228205b41f86eb | Sent |
+| [#9](https://github.com/MVEST22/ai-in-accounting-take-home-2/issues/9) | G09 | 1a22820607984ef8 | Sent |
+| [#10](https://github.com/MVEST22/ai-in-accounting-take-home-2/issues/10) | G10 | 1a2282064656d5c9 | Sent |
+| [#11](https://github.com/MVEST22/ai-in-accounting-take-home-2/issues/11) | G08 | 1a228206a8c11c95 | Sent |
