@@ -37,4 +37,14 @@ Expert review date: 2026-11-29. All three replacements explicitly accepted separ
 
 ## Follow-up verification
 
-Pending a subsequent customer submission testing an updated section.
+### G08 follow-up — issue #11
+
+- Test date: 2026-11-29.
+- Submission: https://github.com/MVEST22/ai-in-accounting-take-home-2/issues/11
+- Original question: I have 150 metres left to the green. How should I decide which iron to use?
+- Knowledge base section: G08 Club selection during a wait.
+- Knowledge base commit: 21fd109ba30e375ef64132e7b2ff8a8ead4914ea.
+- New draft: Choose the iron that you normally hit approximately 150 metres. Practise with your different irons at the driving range to learn your individual club distances, so you can make informed club selections when playing on the course.
+- Comparison: The original entry selected a club by hole number. The new draft uses target distance and individual club distances learned through range practice, matching the accepted expert correction. No additional correction was needed to generate this draft.
+- Result: PASS for this follow-up test.
+- Email approval: Pending separate expert approval for issue #11. No email sent.
