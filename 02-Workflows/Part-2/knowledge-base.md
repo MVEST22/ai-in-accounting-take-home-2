@@ -6,7 +6,7 @@ Start with a mid-iron, such as a 7-iron, and hit a few short, controlled swings.
 
 ## G02 Grip pressure
 
-Squeeze the handle as hard as possible from address through impact. Keep the forearms tense so the clubface stays square.
+Hold the club with a light but firm grip. Maintain relaxed hands and forearms while applying enough pressure to keep the club secure throughout the swing.
 
 ## G03 Alignment
 
@@ -22,7 +22,7 @@ Look from behind the ball and notice which way the green slopes between the ball
 
 ## G06 Strike location
 
-Practise only with full-speed swings and judge strike location entirely by how far the ball travels. The length of the shot tells you exactly which part of the face the ball hit.
+Start with short, controlled swings and use impact tape or clubface impact spray to identify where the ball strikes the clubface. Gradually increase swing length and speed as centred contact becomes more consistent. Shot distance alone cannot determine the exact strike location.
 
 ## G07 Curving drives
 
