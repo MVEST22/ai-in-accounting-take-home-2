@@ -8,4 +8,7 @@
 
 **Discussion:** In liquidity management, the relevant risk is a cash shortfall rather than necessarily an accounting loss. Simulation helps estimate the probability and magnitude of that shortfall.
 
-Sources actually read and time spent have not yet been confirmed.
+## Learning sources
+The student confirmed that they had read the three previously provided learning sources: IBM (Monte Carlo simulation), the Association of Corporate Treasurers (practical liquidity management), and NumPy (random sampling). See [learning materials](README.md) for links.
+
+The actual time spent has not yet been recorded.
