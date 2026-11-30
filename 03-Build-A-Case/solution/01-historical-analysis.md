@@ -3,7 +3,7 @@
 ## Primary evidence
 The student's original Excel workbook, `Exercise 1,2.xlsx`, is the primary solution for Exercises 1 and 2. The student supplied the workbook, and inspection confirmed the historical invoice sheet contains 208 payment-delay formulas and that the workbook includes three PivotTables.
 
-**Workbook upload to this directory is pending.** Once uploaded, open [the original workbook](Exercise%201%2C2.xlsx).
+The original workbook is now present in this directory. Open [the original workbook](Exercise%201%2C2.xlsx).
 
 Relevant worksheets: `historical_invoices`, `Pivot 1`, `Pivot 2` and `Pivot 3`. These contain the student's original calculations, payment-delay distributions and charts. The assistant's previous numerical summaries have been removed from the current version of this document in favour of the student's own work.
 
