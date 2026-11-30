@@ -1,0 +1,7 @@
+parameter,value,unit
+opening_cash,500000,DKK
+existing_credit_limit,250000,DKK
+forecast_weeks,13,weeks
+simulation_count,10000,paths
+maximum_residual_risk,0.05,fraction
+random_seed,42,integer

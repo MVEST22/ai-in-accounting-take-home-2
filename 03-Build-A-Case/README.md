@@ -15,5 +15,7 @@ Monte Carlo simulation for short-term corporate liquidity management.
 
 ## Current work
 - [Step 1 — Learning exercise](01-Learn-the-Technology/README.md)
+- [Step 2 — Teaching case and starting materials](case/CASE.md)
+- [Case design decisions](case/DESIGN_DECISIONS.md)
 
-This is a working draft, not the finished assignment. Learning observations, experiments, time spent and feedback will be documented only when actually completed. The full case data and solution are not yet included. All example financial data is fictional.
+This is a working draft, not the finished assignment. Learning observations, experiments, time spent and feedback will be documented only when actually completed. The case instructions and starting data are included. The full worked solution is not yet included. All example financial data is fictional.
