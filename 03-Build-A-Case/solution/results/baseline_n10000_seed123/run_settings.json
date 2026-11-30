@@ -1,0 +1,11 @@
+{
+  "scenario": "baseline",
+  "trials": 10000,
+  "seed": 123,
+  "forecast_weeks": 13,
+  "opening_cash_dkk": 500000,
+  "existing_credit_limit_dkk": 250000,
+  "maximum_residual_risk": 0.05,
+  "sampling": "independent historical invoice delays with replacement within segment",
+  "forecast_invoice_total_dkk": 6550000
+}
