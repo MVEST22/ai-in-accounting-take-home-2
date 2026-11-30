@@ -1,0 +1,9 @@
+PASS: Manual example: W1 cash 20,000; W2 cash 40,000; required credit 0; W1 outstanding 100,000 DKK.
+PASS: Beyond-horizon invoice retained; credit requirement 60,000 DKK.
+PASS: All 13 zero-delay closing balances match the Excel benchmark.
+PASS: All 10,000 regenerated baseline paths exactly match the original local baseline CSV.
+PASS: All scenarios reuse identical underlying historical delay draws.
+PASS: All 30,000 stress paths reconcile invoice value, including later receipts.
+PASS: Additional delays never improve cumulative cash.
+PASS: Unexpected expense reduces cash by DKK 250,000 from week 8.
+PASS: Capex deferral increases cash by DKK 165,000 from week 6; the payment remains due in week 14.

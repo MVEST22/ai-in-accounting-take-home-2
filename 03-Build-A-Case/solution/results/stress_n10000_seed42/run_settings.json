@@ -1,0 +1,24 @@
+{
+  "trials_per_scenario": 10000,
+  "seed": 42,
+  "forecast_weeks": 13,
+  "opening_cash_dkk": 500000,
+  "existing_credit_limit_dkk": 250000,
+  "maximum_residual_risk": 0.05,
+  "paired_draws": true,
+  "baseline_reference": "results\\baseline_n10000_seed42\\simulation_paths.csv",
+  "scenarios": {
+    "payment_delay": {
+      "extra_delay_weeks": 1
+    },
+    "unexpected_expense": {
+      "week": 8,
+      "amount_dkk": 250000
+    },
+    "capex_deferral": {
+      "original_week": 6,
+      "new_week": 14,
+      "amount_dkk": 165000
+    }
+  }
+}
