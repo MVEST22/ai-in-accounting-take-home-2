@@ -1,0 +1,4 @@
+PASS: Manual example: W1 cash 20,000; W2 cash 40,000; required credit 0; W1 outstanding 100,000 DKK.
+PASS: Beyond-horizon invoice retained; credit requirement 60,000 DKK.
+PASS: All 13 zero-delay closing balances match the Excel benchmark.
+PASS: All 1,000 simulated paths reconcile to DKK 6,550,000.
