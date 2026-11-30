@@ -12,12 +12,13 @@ python -m streamlit run dashboard.py
 
 The check compares each scenario's shortage risk, risk after the existing facility, recommended limit and risk after that limit with the student's Exercise 5 comparison. It also checks the deterministic forecast and original path reconciliation.
 
-## Student verification (pending)
-1. Select Baseline, credit DKK 250,000 and target 5%. Compare with Excel.
-2. Increase selected credit to DKK 310,000 and verify the residual risk is 4.92%.
-3. Select Payment delay and verify the recommended limit is DKK 810,000.
-4. Select Capex deferral and verify the existing facility meets the 5% target.
-5. Change the risk tolerance and explain how the required facility changes.
-6. Save original screenshots and a comparison CSV if desired. Explain the dashboard's educational and professional value in your own words.
+## Student verification
+The student launched the dashboard locally. See the [original screenshot evidence](results/dashboard-evidence/).
+- Baseline with DKK 250,000 and target 5%: 10.87% residual risk, DKK 310,000 recommendation.
+- Baseline with DKK 310,000: 4.92% residual risk.
+- Payment delay: DKK 810,000 recommended.
+- Capex deferral: existing facility meets the 5% target.
 
-The scenario slider and tolerance are decisions, not additional stochastic assumptions. The chart always shows the original deterministic baseline as a reference. No new experiments or student verification are claimed until the student runs the dashboard.
+These four tests reproduce the corresponding Excel results. The separate --check command, CSV export and changing the risk tolerance have not been independently evidenced. The student can additionally test a different tolerance and explain the resulting credit limit.
+
+The scenario slider and tolerance are decisions, not additional stochastic assumptions. The chart always shows the original deterministic baseline as a reference.
