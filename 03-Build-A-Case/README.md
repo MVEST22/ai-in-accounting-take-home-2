@@ -18,5 +18,9 @@ Nordhavn Supply ApS is a fictional Danish wholesaler assessing 13-week liquidity
 4. [Stress testing instructions](solution/05-stress-test-instructions.md) and [student conclusions](solution/05-stress-test-conclusions.md): [Python script](solution/stress_test.py), [original Excel workbook](solution/Exercise%205.xlsx) and [original stress-test outputs](solution/results/stress_n10000_seed42/).
 5. [Interactive dashboard instructions](solution/06-dashboard-instructions.md): [Python dashboard](solution/dashboard.py) and [local execution screenshots](solution/results/dashboard-evidence/).
 
+## Final reflection and supporting documentation
+- [Student-approved final reflection](FINAL_REFLECTION.md)
+- [Supporting documentation and evidence guide](SUPPORTING_DOCUMENTATION.md)
+
 ## Status
-The teaching case, original calculations, simulation runs, stress tests and locally demonstrated dashboard are included. Final educational and professional reflection is pending. No peer testing is claimed.
+The teaching case, original calculations, simulation runs, stress tests, locally demonstrated dashboard and final reflection are included. The dashboard screenshots demonstrate scenario selection and the credit facility control at a 5% tolerance; other interface tests are not claimed. No peer testing is claimed.
