@@ -1,3 +1,3 @@
-# Exercise 4 — Simulation sensitivity evidence
+# Original local sensitivity run evidence
 
-The student completed this local run (10,000 paths, seed 123). The supplied original CSV, settings and validation report were checked for row counts, unique path IDs, invoice reconciliation, minimum balances and required credit calculations. All checks passed. Upload the unchanged original output files here. The student's Excel analysis is the primary calculation evidence.
+The student uploaded the original [simulation_paths.csv](simulation_paths.csv), [run_settings.json](run_settings.json) and [validation.txt](validation.txt). The student's original Exercise 4 Excel workbook is the primary calculation evidence. These files have not been regenerated or changed by the assistant.
